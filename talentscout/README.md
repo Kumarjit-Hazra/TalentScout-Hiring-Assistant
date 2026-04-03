@@ -279,3 +279,9 @@ The application implements a multi-layered defense strategy to ensure Alex never
 ## 📄 License
 
 This project was created as part of an AI/ML Internship Assignment for TalentScout. All code is original and written for educational and demonstrative purposes.
+
+---
+
+<p align="center">
+  Made with ❤️ by <b>Kumarjit Hazra</b>
+</p>
