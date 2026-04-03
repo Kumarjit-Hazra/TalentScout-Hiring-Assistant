@@ -1,1 +1,0 @@
-# TalentScout-Hiring-Assistant
